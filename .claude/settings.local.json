@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import sys; print\\(sys.version_info\\)\")",
+      "Bash(ollama --version)",
+      "Bash(PYTHON=python3 bash *)",
+      "Bash(ollama list *)",
+      "Bash(ollama pull *)",
+      "Bash(rtk ls *)"
+    ]
+  }
+}
